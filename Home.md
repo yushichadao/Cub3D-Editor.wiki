@@ -13,7 +13,7 @@
 | 入口 | 链接 | 说明 |
 | :--- | :--- | :--- |
 | 主页 | https://cub3d-editor.cn/（境内，国内直连推荐）或 https://yushichadao.github.io/Cub3D-Editor/（境外） | 产品介绍、九语言切换、下载入口 |
-| 网页版编辑器 | https://cub3d-editor.cn/Web/index.html（境内）或 https://yushichadao.github.io/Cub3D-Editor/Web/index.html（境外） | 无需安装，浏览器直接打开 |
+| 网页版编辑器 | https://cub3d-editor.cn/web/index.html（境内）或 https://yushichadao.github.io/Cub3D-Editor/web/index.html（境外） | 无需安装，浏览器直接打开 |
 | 最新 Release | https://github.com/yushichadao/Cub3D-Editor/releases/latest | PC 安装版 / 便携版、Android APK |
 | 问题反馈 | https://github.com/yushichadao/Cub3D-Editor/issues | Bug 报告与功能建议 |
 | 仓库源码 | https://github.com/yushichadao/Cub3D-Editor | README、构建脚本与源代码 |
@@ -25,17 +25,17 @@
 ## 平台指南
 
 ### Web 版（免安装）
-直接在浏览器打开 [Web 版编辑器（境内）](https://cub3d-editor.cn/Web/index.html) 或 [Web 版编辑器（境外）](https://yushichadao.github.io/Cub3D-Editor/Web/index.html) 即可使用。
+直接在浏览器打开 [Web 版编辑器（境内）](https://cub3d-editor.cn/web/index.html) 或 [Web 版编辑器（境外）](https://yushichadao.github.io/Cub3D-Editor/web/index.html) 即可使用。
 - 桌面浏览器默认使用鼠标布局。
 - 在平板或手机浏览器中自动切换为触屏布局；也可在 URL 后加 `?touch` 强制使用触屏模式。
 
 ### PC 版（Windows）
 1. 前往 [Releases](https://github.com/yushichadao/Cub3D-Editor/releases/latest)。
-2. 下载 `Cub3D-Editor-Setup.exe`（安装版）或 `Cub3D-Editor-Portable.exe`（便携版，免安装）。
+2. 下载 `Cub3D-Editor-Setup-1.0.0-x64.exe`（安装版）或 `Cub3D-Editor-Portable-1.0.0-x64.exe`（便携版，免安装）。
 3. 运行即可开始使用。
 
 ### Android 版
-1. 下载 Release 中的 `Cub3D-Editor.apk`。
+1. 下载 Release 中的 `Cub3D-Editor-release-1.0.0-universal.apk`。
 2. 允许「未知来源」应用安装。
 3. 安装后打开，支持全屏运行与系统分享面板导出。
 
@@ -84,7 +84,7 @@ Cub3D Editor 配套了九语言使用说明书，源文件位于仓库 `shared/d
 node tools/sync-shared.mjs
 
 # 2. 进入对应平台目录构建
-cd Web   && npm start          # 本地预览 Web 版
+cd web   && npm start          # 本地预览 Web 版
 cd PC    && npm run dist       # 构建 Windows 安装版 + 便携版
 cd Android && npm run apk:release # 构建 Android release APK
 ```
